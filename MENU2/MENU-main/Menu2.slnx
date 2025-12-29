@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Menu2/Menu2.vcxproj" Id="48aaf089-902a-40a4-b74b-cf3f50e1e201" />
+</Solution>
